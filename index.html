@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ChargeWise AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Welcome to ChargeWise AI</h1>
+
+    <p>Smart Electric Vehicle Charging Platform</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Charging Stations</a>
+        <a href="#">About</a>
+    </nav>
+
+    <section class="hero">
+
+        <h2>Find Your EV Charging Station</h2>
+
+        <p>
+            Discover nearby charging stations,
+            check availability and plan your EV journey.
+        </p>
+
+       <button onclick="goToSearch()">Explore Charging Stations</button>
+
+    </section>
+
+    <section class="search-section">
+
+        <h2>Find Charging Stations Near You</h2>
+
+        <p>Enter your city or location to get started.</p>
+
+        <input
+            type="text"
+            id="locationInput"
+            placeholder="Enter your location"
+        >
+
+        <button onclick="searchStations()">
+            Search Stations
+        </button>
+
+        <div class="filters">
+
+            <label>Select Charger Type:</label>
+
+            <select id="chargerType">
+                <option value="All">All Chargers</option>
+                <option value="AC">AC Charging</option>
+                <option value="DC">DC Fast Charging</option>
+            </select>
+
+        </div>
+
+        <div id="results"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+    <section class="calculator">
+
+    <h2>EV Charging Cost Calculator</h2>
+
+    <p>Enter your energy requirement and charging price.</p>
+
+    <input
+        type="number"
+        id="units"
+        placeholder="Energy required (kWh)"
+    >
+
+    <input
+        type="number"
+        id="rate"
+        placeholder="Price per kWh (Rs.)"
+    >
+
+    <button onclick="calculateCost()">
+        Calculate Cost
+    </button>
+
+    <h3 id="costResult"></h3>
+
+</section>
+
+</body>
+</html>
